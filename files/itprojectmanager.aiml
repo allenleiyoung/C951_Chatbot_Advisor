@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+	<category>
+        <pattern>it project manager</pattern>
+        <template>IT Project Managers are in charge of planning, budgeting, and basically running an organization’s IT goals and initiatives.
+<br></br>
+Skills: Strong leadership skills are vital in this role. As the IT Project Manager, you will be responsible for not only heading up a team, but guiding, hiring, and making decisions for the interest of all.
+            <br></br> <br></br>
+            <link>
+                <text>Learn more here </text>
+                <url>https://www.coursera.org/articles/it-project-manager</url>
+            </link>
+            <button>
+                <text>Return to explore other career options </text>
+                <postback>top careers</postback>
+            </button>
+             <button>
+                <text>Return to our assisted career path </text>
+                <postback>find a career</postback>
+            </button>
+        </template>
+    </category>
+	<category>
+        <pattern>it project manager question</pattern>
+        <template>You should consider being an IT Project Manager.
+        <br></br><br></br>
+        IT Project Managers are in charge of planning, budgeting, and basically running an organization’s IT goals and initiatives.
+        <br></br>
+        Skills: Strong leadership skills are vital in this role. As the IT Project Manager, you will be responsible for not only heading up a team, but guiding, hiring, and making decisions for the interest of all.
+            <br></br> <br></br>
+            <link>
+                <text>Learn more here </text>
+                <url>https://www.coursera.org/articles/it-project-manager</url>
+            </link>
+            <button>
+                <text>Return to explore other career options </text>
+                <postback>top careers</postback>
+            </button>
+             <button>
+                <text>Return to our assisted career path </text>
+                <postback>find a career</postback>
+            </button>
+        </template>
+    </category>
+</aiml>

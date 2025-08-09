@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    
+    
+    <category>
+        <pattern>start</pattern>
+        <template>Welcome! I am a Computer Science department bot. Please select one of the following to get started: 
+            <button>
+                <text>Learn about the top 5 CS career paths</text>
+                <postback>top careers</postback>
+            </button>
+            <button>
+                <text>Help me decide on a career path</text>
+                <postback>find a career</postback>
+            </button>    
+        </template>
+    </category>
+    
+   
+   <category>
+        <pattern>top careers</pattern>
+        <template>Here are the top 5 career paths for CS students currently.
+                    <br></br><br></br>
+        DISCLAIMER<br>
+        </br> If any of these categories don't appeal to you please type "help" to get in contact with a representative so that we may help you more effectively.
+         <br></br><br></br>
+            <link>
+                <text> Source</text>
+                <url>https://joinhandshake.com/blog/students/top-10-jobs-for-computer-science-majors/</url>
+            </link>
+        
+            <button>
+                <text>1.Software Developer</text>
+                <postback>software developer</postback>
+            </button>
+            <button>
+                <text>2. Web Developer</text>
+                <postback>web developer</postback>
+            </button>
+            <button>
+                <text>3. UX Designer</text>
+                <postback>ux designer</postback>
+            </button>
+            <button>
+                <text>4. Mobile App Developer</text>
+                <postback>mobile app developer</postback>
+            </button>
+            <button>
+                <text>5. IT Project Manager</text>
+                <postback>it project manager</postback>
+            </button>
+        </template>
+    </category>
+    
+    
+    
+     <category>
+        <pattern>find a career</pattern>
+        <template>We will now ask you a series of questions to provide suggestions on career paths to consider.
+        <br></br><br></br>
+        Do you prefer to work with information technology (IT) and hardware OVER development and software?
+            <button>
+                <text>Yes, I prefer working with IT and hardware</text>
+                <postback>it question</postback>
+            </button>
+            <button>
+                <text>No, I prefer working with software</text>
+                <postback>development question</postback>
+            </button>
+        </template>
+    </category>
+        
+        
+    <category>
+        <pattern>it question</pattern>
+        <template> Do you enjoy working in a managerial capacity?  
+            <button>
+                <text>Yes</text>
+                <postback>it project manager question</postback>
+            </button>
+            <button>
+                <text>No</text>
+                <postback>no suggested job</postback>
+            </button>
+        </template>
+    </category>    
+    
+    <category>
+        <pattern>programming question 2</pattern>
+        <template> Do you enjoy engineering, designing, installing, testing, and maintaining software systems?
+            <button>
+                <text>Yes</text>
+                <postback>software developer question</postback>
+            </button>
+            <button>
+                <text>No</text>
+                <postback>mobile app developer question</postback>
+            </button>
+        </template>
+    </category>
+
+    
+        <category>
+            <pattern>development question</pattern>
+            <template> Is User Experience(UX)/Front-End design more appealing over Operations/Logistics/Back-end design?
+                <button>
+                    <text>Yes</text>
+                    <postback>front end question</postback>
+                </button>
+                <button>
+                    <text>No</text>
+                    <postback>back end question</postback>
+                </button>
+            </template>
+        </category>
+        
+
+    
+    <category>
+        <pattern>front end question</pattern>
+        <template> Do you enjoy working with HTML/CSS?
+            <button>
+                <text>yes</text>
+                <postback>web developer question</postback>
+                <!--postback to webdev.aiml-->
+            </button>
+            <button>
+                <text>No</text>
+                <postback>ux designer question</postback>
+            </button>
+        </template>
+    </category>
+
+    
+    <category>
+        <pattern>back end question</pattern>
+        <template> Would you prefer developing for mobile devices?
+            <button>
+                <text>Yes</text>
+                <postback>mobile app developer question</postback>
+            </button>
+            <button>
+                <text>No</text>
+                <postback>software developer question</postback>
+            </button>
+        </template>
+    </category>
+
+
+</aiml>

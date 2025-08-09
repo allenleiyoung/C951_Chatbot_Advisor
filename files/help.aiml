@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>hello</pattern>
+        <template>Hello! I'm the career advisory bot. Please type "start" to get started.</template>
+    </category>    
+    <category>
+        <pattern>hey</pattern>
+        <template>Hey! I'm the career advisory bot. Please type "start" to get started.</template>
+    </category>
+    <category>
+        <pattern>hi</pattern>
+        <template>Hi! I'm the career advisory bot. Please type "start" to get started.</template>
+    </category>
+        
+    <category>
+        <pattern>help ^ </pattern>
+        <template>To reach out to an advisory representative, please pick a time-slot for your earliest availability, and an advisor will reach out.
+
+            <button>
+                <text>07:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            
+            <button>
+                <text>08:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            
+            <button>
+                <text>09:00 PST</text>
+                <postback>thank you</postback>
+            </button>            <button>
+                <text>10:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            
+            <button>
+                <text>11:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            
+            <button>
+                <text>12:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            <button>
+                <text>13:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            <button>
+                <text>14:00 PST</text>
+                <postback>thank you</postback>
+            </button>            
+            <button>
+                <text>15:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            <button>
+                <text>16:00 PST</text>
+                <postback>thank you</postback>
+            </button>            
+            <button>
+                <text>17:00 PST</text>
+                <postback>thank you</postback>
+            </button>
+            
+        </template>
+    </category>
+    <category>
+        <pattern>thank you</pattern>
+        <template> Your advisor will reach out at the designated appointment time; thank you!
+        </template>
+    </category>
+    <category>
+        <pattern>support ^</pattern>
+        <template>Please type "help" for more to schedule an appointment.</template>
+    </category>
+    <category>
+        <pattern>schedule ^</pattern>
+        <template>Please type "help" for more to schedule an appointment.</template>
+    </category>
+    <category>
+        <pattern>appointment ^</pattern>
+        <template>Please type "help" for more to schedule an appointment.</template>
+    </category>    <category>
+        <pattern>arrange ^</pattern>
+        <template>Please type "help" for more to schedule an appointment.</template>
+    </category>
+    
+    <category>
+        <pattern>no suggested job</pattern>
+        <template>You have a unique skill-set, we recommend speaking with an advisor for a more personalized experience. Please type "help" to schedule an appointment!</template>
+    </category>
+    
+</aiml>

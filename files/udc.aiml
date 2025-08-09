@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+  <category>
+    <pattern>*</pattern>
+    <template>I do NOT understand your response. <br></br>To begin survey process type "start". 
+    <br>
+        
+    </br><br></br>If you would like assistance please type "help" to schedule an appointment for assistance.</template>
+  </category>
+</aiml>
+
+<!--ultimate default category-->

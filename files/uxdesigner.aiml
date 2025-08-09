@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>ux designer</pattern>
+        <template>UX Designers are in charge of creating significant and relevant experiences for users of a particular product or platform. They’re part of the reason why you love your favorite apps and their interfaces.
+<br></br>
+Skills: Knowledge of programming and computer systems can greatly aid your success in this role–this expertise makes it easier to translate your design vision to your team. Additionally, it helps if you’re well-versed in user empathy, which allows you to see the product as the future users would and adjust accordingly.
+            <br></br> <br></br>
+            <link>
+                <text> Learn more here</text>
+                <url>https://www.interaction-design.org/literature/topics/ux-design?srsltid=AfmBOoosXiaQzyAS9Px8LcyhbBCtYndRKqmACp4LS3cbtTT05NM75dbE</url>
+            </link>
+            <button>
+                <text>Return to explore other career options</text>
+                <postback>top careers</postback>
+            </button>
+             <button>
+                <text>Return to our assisted career path </text>
+                <postback>find a career</postback>
+            </button>
+        </template>
+    </category>
+    <category>
+        <pattern>ux designer question</pattern>
+        <template>You should consider becoming a UX designer
+        <br></br><br></br>
+UX Designers are in charge of creating significant and relevant experiences for users of a particular product or platform. They’re part of the reason why you love your favorite apps and their interfaces.
+<br></br>
+Skills: Knowledge of programming and computer systems can greatly aid your success in this role–this expertise makes it easier to translate your design vision to your team. Additionally, it helps if you’re well-versed in user empathy, which allows you to see the product as the future users would and adjust accordingly.            <br></br> <br></br>
+            <link>
+                <text> Learn more here</text>
+                <url>https://www.interaction-design.org/literature/topics/ux-design?srsltid=AfmBOoosXiaQzyAS9Px8LcyhbBCtYndRKqmACp4LS3cbtTT05NM75dbE</url>
+            </link>
+            <button>
+                <text>Click here to explore other career options.</text>
+                <postback>top careers</postback>
+            </button>
+             <button>
+                <text>Return to our assisted career path </text>
+                <postback>find a career</postback>
+            </button>
+        </template>
+    </category>
+</aiml>
